@@ -162,6 +162,13 @@ addVideo(
       "https://youtube.com/shorts/sDK6O0fcVV0?feature=share",
       "",
     );
+
+addVideo(
+      videoEditingData,
+      "Motion Graphic Advanced",
+      "https://youtu.be/8mWJh8cZqFE",
+      "Program Mimpi Anak Indonesia",
+    );
 // TAMBAH DATA DI ATAS SINI - VIDEO EDITING
 
 
