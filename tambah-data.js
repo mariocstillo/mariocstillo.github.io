@@ -145,46 +145,23 @@ addTestimonial('JL', 'ZULHAM ABIDIN', 'Anggota Komunitas Fotografi',
 addVideo(
       videoEditingData,
       "Beyond 9 to 5",
-      "https://youtu.be/xCAEMtsF5LQ?si=iAgqGBmK1Eh-he-6",
+      "https://youtu.be/KZpSNU53-NE",
       "Competition Editing Stock Bank Season 5",
     );
 
-    addVideo(
+ addVideo(
       videoEditingData,
-      "SPEEDRAMP",
-      "https://youtube.com/shorts/BrOmyGBo4ug?si=xSuusLeKua6MMeoq",
-      "Video pendek speed ramp yang menampilkan Porsche putih, dengan perubahan tempo untuk menonjolkan detail bodi dan velgnya.",
-    );
-
-    addVideo(
-      videoEditingData,
-      "SPEEDRAMP",
-      "https://youtube.com/shorts/dZPZ1QJy93A?si=BRDDZQ4M4UbTszQ-",
-      "Truk tambang berukuran besar menjadi fokus video speed ramp ini, dengan aksen efek visual pada bagian roda.",
-    );
-
-    addVideo(
-      videoEditingData,
-      "RING PORTAL",
-      "https://youtu.be/q0vUPK2toT0?si=ML-pYhovb0pEDFr5",
-      "Eksperimen efek visual ring portal bercahaya merah yang menjadi pusat perhatian dalam adegan.",
-    );
-
-    addVideo(
-      videoEditingData,
-      "Teleport VFX",
-      "https://youtu.be/xCAEMtsF5LQ?si=iAgqGBmK1Eh-he-6",
-      "Efek teleport diterapkan pada adegan di lingkungan sekolah untuk memberi kesan perpindahan secara instan.",
+      "Motion Graphic Gojek",
+      "https://youtu.be/mfipVL1n2HQ",
+      "",
     );
 
 addVideo(
       videoEditingData,
-      "Teleport VFXS",
-      "https://youtu.be/xCAEMtsF5LQ?si=iAgqGBmK1Eh-he-6",
-      "EfekWWWWW teleport diterapkan pada adegan di lingkungan sekolah untuk memberi kesan perpindahan secara instan.",
+      "Hyrox X Makeover",
+      "https://youtube.com/shorts/sDK6O0fcVV0?feature=share",
+      "",
     );
-
-
 // TAMBAH DATA DI ATAS SINI - VIDEO EDITING
 
 
@@ -193,87 +170,15 @@ addVideo(
 // ========================================================DIBAWAH INI ADALAH HALAMAN VIDEOGRAPHY PROJECTS===============================================================
 
 /* E. VIDEO PADA HALAMAN VIDEOGRAPHY PROJECTS*/
-
-    addVideo(
-      videographyData,
-      "Pesanteren Darul Aman Gombara",
-      "https://youtu.be/cM0ueRelGx0?si=XrpwuYeXV6AGdFJq",
-      "Suasana kegiatan para santri Darul Aman Gombara dipadukan dengan efek crowd glitch sebagai aksen visual.",
-    );
     
-
-    addVideo(
-      videographyData,
-      "OPENING VISUAL",
-      "https://youtu.be/3QjieHpYMsQ?si=qrna19s8nhCCfhsy",
-      "Opening visual sekolah dengan tampilan udara area sekolah, identitas generasi, dan montase berbagai kegiatan.",
-    );
-
-    addVideo(
-      videographyData,
-      "CLEAN WALK EFFECT",
-      "https://youtu.be/3QjieHpYMsQ?si=qrna19s8nhCCfhsy",
-      "Tautan ini saat ini mengarah ke video OPENING VISUAL yang sama: montase udara sekolah dan kegiatan siswa.",
-    );
-
-
-addVideo(
-      videographyData,
-      "CLEAN WAFDDDFFLK EFFECT",
-      "https://youtu.be/3QjieHpYMsQ?si=qrna19s8nhCCfhsy",
-      "Tautan ini saat ini mengarah ke video OPENING VISUAL yang sama: montase udara sekolah dan kegiatan siswa.",
-    );
-  
-
 
 // TAMBAH DATA DI ATAS SINI - VIDEOGRAPHY PROJECTS
 
 // ===============================================DIBAWAH INI ADALAH HALAMAN PHOTOGRAPHY SESSIONS========================================================================
 
 /* F. FOTO PADA HALAMAN PHOTOGRAPHY SESSIONS*/
-addPhoto(
-  "Photography Session Showcase",
-  "upload/iyakah.jpg",
-  "Contoh hasil photography session Mario",
-  "Dokumentasi suasana acara outdoor dengan pengunjung dan fotografer di area kegiatan.",
-);
+
     
-    
-    addPhoto(
-    'Photography Session Showcase',
-    'upload/fotography.jpg',
-    'Contoh hasil photography session Mario',
-    'Momen candid di tepi pantai, menangkap gerak dan suasana liburan yang santai.'
-    );
-
-    addPhoto(
-      "Photography Session Showcase",
-      "upload/asik.png",
-      "Contoh hasil photography session Mario",
-      "Portrait close-up dengan pencahayaan dramatis untuk menonjolkan ekspresi dan karakter.",
-    );
-
-    addPhoto(
-      "Photography Session Showcase",
-      "upload/jackie.jpg",
-      "Contoh hasil photography session Mario",
-      "Portrait full-body di tepi pantai dengan cahaya alami dan latar laut terbuka.",
-    );
-
-
-    addPhoto(
-      "Photography Session Showcase",
-      "upload/ramenih.jpg",
-      "Contoh hasil photography session Mario",
-      "Foto bersama selepas acara dengan pencahayaan panggung yang meriah.",
-    );
-
-    addPhoto(
-      "Photography Session Showcase",
-      "upload/yayaya.jpg",
-      "Contoh hasil photography session Mario",
-      "Potret dua orang di area perkotaan pada malam hari dengan suasana cahaya kota.",
-    );
 
 
 // TAMBAH DATA DI ATAS SINI - PHOTOGRAPHY SESSIONS
