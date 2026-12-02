@@ -177,6 +177,14 @@ addVideo(
       "Efek teleport diterapkan pada adegan di lingkungan sekolah untuk memberi kesan perpindahan secara instan.",
     );
 
+addVideo(
+      videoEditingData,
+      "Teleport VFXS",
+      "https://youtu.be/xCAEMtsF5LQ?si=iAgqGBmK1Eh-he-6",
+      "EfekWWWWW teleport diterapkan pada adegan di lingkungan sekolah untuk memberi kesan perpindahan secara instan.",
+    );
+
+
 // TAMBAH DATA DI ATAS SINI - VIDEO EDITING
 
 
@@ -204,6 +212,14 @@ addVideo(
     addVideo(
       videographyData,
       "CLEAN WALK EFFECT",
+      "https://youtu.be/3QjieHpYMsQ?si=qrna19s8nhCCfhsy",
+      "Tautan ini saat ini mengarah ke video OPENING VISUAL yang sama: montase udara sekolah dan kegiatan siswa.",
+    );
+
+
+addVideo(
+      videographyData,
+      "CLEAN WAFDDDFFLK EFFECT",
       "https://youtu.be/3QjieHpYMsQ?si=qrna19s8nhCCfhsy",
       "Tautan ini saat ini mengarah ke video OPENING VISUAL yang sama: montase udara sekolah dan kegiatan siswa.",
     );
