@@ -169,44 +169,6 @@ addVideo(
       "https://youtu.be/8mWJh8cZqFE",
       "Program Mimpi Anak Indonesia",
     );
-</script>
-
-<div id="hasil-kategori-video"></div>
-
-<script>
-  (function () {
-    const target = document.getElementById("hasil-kategori-video");
-    if (!target || !Array.isArray(videoEditingData)) return;
-
-    const deskripsiKategori = {
-      "Event": "I will make your event video interesting"
-    };
-
-    const kelompok = {};
-    videoEditingData.forEach((v) => {
-      const kat = v.category || "Event";
-      if (!kelompok[kat]) kelompok[kat] = [];
-      kelompok[kat].push(v);
-    });
-
-    target.innerHTML = Object.keys(kelompok).map((kat) => `
-      <div style="max-width:680px; margin:0 auto 40px; text-align:center;">
-        <h3 style="font-family:Georgia,serif; font-size:22px; margin-bottom:6px;">${kat}</h3>
-        <p style="font-family:Georgia,serif; font-size:15px; color:#555; margin-bottom:20px;">${deskripsiKategori[kat] || ""}</p>
-        ${kelompok[kat].map((v) => {
-          const match = (v.url || "").match(/(?:youtu\.be\/|shorts\/|v=)([A-Za-z0-9_-]{11})/);
-          const id = match ? match[1] : "";
-          return id ? `
-            <div style="margin-bottom:20px;">
-              <iframe width="100%" height="360" src="https://www.youtube.com/embed/${id}" loading="lazy" allowfullscreen style="border:0;"></iframe>
-            </div>
-          ` : "";
-        }).join("")}
-      </div>
-    `).join("");
-  })();
-</script>
-
 
 // TAMBAH DATA DI ATAS SINI - VIDEO EDITING
 
